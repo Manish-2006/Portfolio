@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Manish S — Portfolio</title>
+  <meta name="description" content="Portfolio website for Manish S, BCA student at AM Jain College, Meenambakkam." />
+  <style>
+    :root {
+      --bg: #0f172a; /* Slate background */
+      --panel: #111827; /* Dark gray panel */
+      --muted: #94a3b8; /* Muted text */
+      --text: #e5e7eb; /* Light text */
+      --accent: #38bdf8; /* Sky blue accent */
+      --accent-2: #22d3ee; /* Cyan accent */
+      --card: #0b1220; /* Deep card background */
+      --border: #1f2937; /* Gray border */
+    }
+    * {
+      box-sizing: border-box;
+    }
+    html {
+      scroll-behavior: smooth;
+    }
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, rgba(56,189,248,.15), rgba(34,211,238,.12)), var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(15, 23, 42, 0.9);
+      padding: 14px 0;
+      border-bottom: 1px solid var(--border);
+      backdrop-filter: saturate(140%) blur(8px);
+    }
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 18px;
+    }
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .nav a {
+      color: var(--muted);
+      text-decoration: none;
+      padding: 8px 10px;
+      border-radius: 10px;
+      transition: all 0.3s ease;
+    }
+    .nav a:hover {
+      background: rgba(148, 163, 184, 0.1);
+      color: var(--text);
+    }
+    .hero {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 72px 0;
+    }
+    .hero h1 {
+      font-size: 44px;
+      margin: 14px 0 10px;
+      line-height: 1.2;
+    }
+    .hero .cta {
+      display: flex;
+      gap: 12px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 16px;
+      border-radius: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: all 0.3s ease;
+    }
+    .btn.primary {
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      color: #03131a;
+    }
+    .btn.ghost {
+      border: 1px solid var(--border);
+      color: var(--text);
+    }
+    .btn:hover {
+      transform: scale(1.05);
+    }
+    .card {
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.02), rgba(255, 255, 255, 0));
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 18px;
+      box-shadow: 0 8px 32px rgba(2, 8, 23, 0.25);
+    }
+    .section-title {
+      font-size: 20px;
+      color: var(--muted);
+      margin-bottom: 14px;
+    }
+    .item {
+      display: flex;
+      gap: 14px;
+      padding: 14px;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      background: var(--card);
+      margin-bottom: 20px;
+    }
+    .dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      margin-top: 8px;
+    }
+    .pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .pill {
+      padding: 8px 12px;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      color: var(--muted);
+    }
+    footer {
+      padding: 36px 0;
+      text-align: center;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+    }
+    @media (max-width: 900px) {
+      .hero {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container nav">
+      <a href="#home" class="logo">Manish S</a>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="home" class="container">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div>
+        <h1>Hi, I’m <span style="background:linear-gradient(135deg,var(--accent),var(--accent-2)); -webkit-background-clip:text; color:transparent;">Manish S</span></h1>
+        <p>Aspiring IT professional focused on learning, growth, and building a career in technology.</p>
+        <div class="cta">
+          <a class="btn primary" href="#contact">Contact Me</a>
+          <a class="btn ghost" href="#projects">View Projects</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+      <div class="section-title">About</div>
+      <div class="card">
+        <p>My name is Manish, and I'm currently pursuing a BCA at AM Jain College, Meenambakkam. I'm passionate about technology and am excited to showcase my journey online.</p>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education">
+      <div class="section-title">Education</div>
+      <div class="card">
+        <div class="item">
+          <div class="dot"></div>
+          <div>
+            <h3>Bachelor of Computer Applications (BCA)</h3>
+            <p>AM Jain College, Meenambakkam • <em>Expected Year: 2027</em></p>
+          </div>
+        </div>
+        <div class="item">
+          <div class="dot"></div>
+          <div>
+            <h3>Anna Gem Science Park School</h3>
+            <p>Completed • <em>Details coming soon</em></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+      <div class="section-title">Skills</div>
+      <div class="card">
+        <p>Skills will be updated as I progress. Here are some of my current ones:</p>
+        <div class="pills">
+          <span class="pill">Programming Basics</span>
+          <span class="pill">Problem Solving</span>
+          <span class="pill">Communication</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+      <div class="section-title">Projects</div>
+      <div class="card">
+        <p><strong>Coming Soon</strong> — Stay tuned for my upcoming projects and case studies.</p>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+      <div class="section-title">Contact</div>
+      <div class="card">
+        <p>You can reach me at:</p>
+        <p>Email: <a href="mailto:manishmathi30@gmail.com">manishmathi30@gmail.com</a><br />
+           Phone: <a href="tel:+918056068085">+91 80560 68085</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div>© <span id="year"></span> Manish S • All rights reserved.</div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
